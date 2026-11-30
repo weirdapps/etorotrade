@@ -1,26 +1,17 @@
 {
-  "timestamp": "2026-11-23T01:23:10.354751+00:00",
-  "total_count": 10978,
-  "new_count": 8,
-  "removed_count": 8,
+  "timestamp": "2026-11-30T02:25:32.991883+00:00",
+  "total_count": 10981,
+  "new_count": 5,
+  "removed_count": 2,
   "sample_new": [
-    "ACCH",
-    "CMWDA.AX",
-    "EVFMD",
-    "GWHTQ",
-    "HZN",
-    "MERCQ",
-    "PLCEQ",
-    "WAI.DE"
+    "BFLR",
+    "BSAA.PA",
+    "CMW.AX",
+    "SKFVERA SS",
+    "SKFVERB SS"
   ],
   "sample_removed": [
-    "ACH",
-    "BKH",
-    "CMW.AX",
-    "EVFM",
-    "GWHT",
-    "MERC",
-    "PLCE",
-    "UMD.DE"
+    "CMWDA.AX",
+    "FNGR"
   ]
 }

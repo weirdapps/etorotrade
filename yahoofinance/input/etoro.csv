@@ -1356,7 +1356,7 @@ ALE,ALLETE Inc,NYSE
 AWR,American States Water Company,NYSE
 HE,Hawaiian Electric Industries Inc,NYSE
 PSN,Parsons Corporation,NYSE
-CWT,California Water Service Group,NYSE
+CWT,Watermark Utilities,NYSE
 OXM,Oxford Industries Inc,NYSE
 EVTC,EVERTEC Inc,NYSE
 EUN0.DE,iShares Edge MSCI Europe Minimum Volatility UCITS ETF,Xetra ETFs
@@ -1871,7 +1871,7 @@ CAVEN.OL,Cavendish Hydrogen ASA,Oslo Stock Exchange
 IJPE.L,iShares MSCI Japan EUR Hedged UCITS ETF,LSE
 SOMA.OL,Solstad Maritime Holding AS,Oslo Stock Exchange
 ITWN.L,iShares MSCI Taiwan UCITS ETF,LSE
-IUSA.L,iShares S&P 500 UCITS ETF (Dist),LSE
+IUSA.L,iShares Core S&P 500 UCITS ETF B,LSE
 IUKP.L,iShares UK Property UCITS ETF,LSE
 VXXOLD,BARCLAYS BANK IPATH S&P 500 VIX S/T FU ETN,NYSE
 XIV,Credit Suisse AG - VelocityShares Daily Inverse VIX Short Term ETN,Nasdaq
@@ -3837,7 +3837,7 @@ BDN,Brandywine Realty Trust,NYSE
 BE,Bloom Energy Corp,NYSE
 BEST,BEST Inc,NYSE
 BHR,Braemar Hotels & Resorts Inc,NYSE
-BIP,Brookfield Infrastructure Partners LP,NYSE
+BIP,Brookfield Infrastructure Partners Inc,NYSE
 BKD,Brookdale Senior Living Inc,NYSE
 BMI,Badger Meter Inc,NYSE
 BOOT,Boot Barn Holdings Inc,NYSE
@@ -4325,7 +4325,7 @@ CKF.AX,Collins Foods Limited,ASX
 CGC.AX,Costa Group Holdings Limited,ASX
 GOZ.AX,Growthpoint Properties Australia,ASX
 EVT.AX,EVT Limited,ASX
-CMWDA.AX,Cromwell Property Group,ASX
+CMW.AX,Cromwell Property Group,ASX
 CQE.AX,Charter Hall Social Infrastructure REIT,ASX
 IMU.AX,Imugene Ltd,ASX
 FSS1,First Sydney stock,ASX
@@ -4462,7 +4462,7 @@ AGTI,Agiliti Inc,NYSE
 SPNS,Sapiens International Corporation NV,Nasdaq
 DLX,Deluxe Corporation,NYSE
 NMFC,New Mountain Finance Corporation,Nasdaq
-FNGR,Fingermotion Inc,Nasdaq
+BFLR,BlueFlare Inc,Nasdaq
 FNA,Paragon 28 Inc,NYSE
 FPI,Farmland Partners Inc,NYSE
 CHCT,Community Healthcare Trust Incorporated,NYSE
@@ -6376,7 +6376,7 @@ ALLK,Allakos Inc,Nasdaq
 TPST,Tempest Therapeutics Inc,Nasdaq
 CTT.AX,Cettire Ltd,ASX
 VNT.AX,Ventia Services Group Pty Lt,ASX
-BTAIQ,Bioxcel Therapeutics Inc,OTC Markets
+BTAIQ,BX LIQ Inc,OTC Markets
 BTBT,Bit Digital Inc,Nasdaq
 ORGO,Organogenesis Holdings Inc,Nasdaq
 SMRT,Smartrent Inc,NYSE
@@ -9821,6 +9821,7 @@ YSS,"York Space Systems, Inc",NYSE
 TKCC.DE,TK ACCELIS GROUP AG & CO KGA,FRA
 MICC.AS,MAGNUM ICE CREAM CO NV,Euronext Amsterdam
 CSG.AS,Czechoslovak Group,Euronext Amsterdam
+BSAA.PA,Parity A Warrant,Euronext Paris
 ITBL.MI,WisdomTree Multi Asset Issuer PLC,Borsa Italiana
 26TA.MI,iShares iBonds Dec 2026 Term ? Italy Govt Bond UCITS ETF,Borsa Italiana
 29GA.MI,iShares iBonds Dec 2029 Term ? Corp UCITS ETF,Borsa Italiana
@@ -10202,6 +10203,7 @@ ALU.AX,Alurion Resources Ltd,ASX
 KMAR.OL,Kongsberg Maritime AS,Oslo Stock Exchange
 OCTVSD-B.ST,Octave Intelligence Plc,Stockholm Stock Exchange
 SIVE.ST,Sivers Semiconductors AB,Stockholm Stock Exchange
+SKFVERB SS,SKF VERTEVO AB - B SHS,Stockholm Stock Exchange
 2800.HK,Tracker Fund of Hong Kong Ltd,HKEX
 2828.HK,Hang Seng China Enterprises Index ETF HKD,HKEX
 3033.HK,CSOP Hang Seng Tech Index ETF,HKEX
@@ -10380,6 +10382,7 @@ MSGR,MSG RANGERS CORP-WI,NYSE
 3308.HK,Zhongji Innolight Co Ltd,HKEX
 3223.HK,Ingenic Semiconductor Co Ltd,HKEX
 6680.HK,JL MAG Rare-Earth Co. Ltd,HKEX
+SKFVERA SS,SKF VERTEVO AB - A SHS,Stockholm Stock Exchange
 BITA,iShares Bitcoin Premium Income ETF,Nasdaq
 QQQM,Invesco Nasdaq 100 ETF,Nasdaq
 IDEF,iShares Defense Industrials and Tech Active ETF,Nasdaq
