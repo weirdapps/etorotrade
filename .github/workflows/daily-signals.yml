@@ -11,17 +11,61 @@ on:
     - cron: '17 22 * * *'
   workflow_dispatch: # Allow manual triggering
 
-# Prevent multiple runs from overlapping
+# Prevent multiple runs from overlapping. Queue, never cancel: since 2026-12-03 the VPS
+# starts this workflow at 22:17 UTC (signals-dispatch.timer in plessas-trading-stack) and the
+# cron above is only the fallback. GitHub delivered that cron 13h and 19h late on 1-2 Dec, so
+# a late cron landing mid-scan must wait its turn, not kill the good run; the gate below then
+# skips it.
 concurrency:
   group: daily-signals
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
+  # ---------------------------------------------------------------------------
+  # Stage 0: skip a scheduled run whose night is already done. A manual run always
+  # proceeds. A scheduled run proceeds unless a "Daily signals" commit landed on master
+  # after the latest 22:17 UTC window, i.e. the VPS-started run already did tonight's work.
+  # Any API error runs the scan: a duplicate run costs minutes, a skipped one costs a day.
+  # ---------------------------------------------------------------------------
+  gate:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    timeout-minutes: 5
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - name: Has tonight's run already committed?
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT: ${{ github.event_name }}
+          REPO: ${{ github.repository }}
+        run: |
+          if [ "$EVENT" != "schedule" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"; echo "manual run: proceeding"; exit 0
+          fi
+          window=$(date -u -d "today 22:17" +%s)
+          [ "$(date -u +%s)" -lt "$window" ] && window=$(date -u -d "yesterday 22:17" +%s)
+          since=$(date -u -d "@$window" +%Y-%m-%dT%H:%M:%SZ)
+          if ! n=$(gh api "repos/$REPO/commits?sha=master&since=$since&per_page=100" \
+                 --jq '[.[] | select(.commit.message | startswith("Daily signals"))] | length'); then
+            echo "run=true" >> "$GITHUB_OUTPUT"; echo "commit lookup failed: proceeding"; exit 0
+          fi
+          if [ "$n" -gt 0 ]; then
+            echo "run=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::Signals for the window since $since are already committed; late cron skipped."
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"; echo "nothing committed since $since: proceeding"
+          fi
+
   # ---------------------------------------------------------------------------
   # Stage 1 — scan the universe in parallel shards, each safely under the 6h cap.
   # Pure compute: no secrets, no push. Each shard uploads its slice as an artifact.
   # ---------------------------------------------------------------------------
   scan:
+    needs: gate
+    if: needs.gate.outputs.run == 'true'
     runs-on: ubuntu-latest
     permissions:
       contents: read  # read-only — shards never push (least privilege per S8264)
