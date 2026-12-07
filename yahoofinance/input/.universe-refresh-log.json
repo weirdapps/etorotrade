@@ -1,17 +1,18 @@
 {
-  "timestamp": "2026-11-30T02:25:32.991883+00:00",
-  "total_count": 10981,
+  "timestamp": "2026-12-07T02:14:33.132313+00:00",
+  "total_count": 10983,
   "new_count": 5,
-  "removed_count": 2,
+  "removed_count": 3,
   "sample_new": [
-    "BFLR",
-    "BSAA.PA",
-    "CMW.AX",
-    "SKFVERA SS",
-    "SKFVERB SS"
+    "CIQ.L",
+    "CRMTQ",
+    "HAL.NA",
+    "RGS.AX",
+    "SMDS US"
   ],
   "sample_removed": [
-    "CMWDA.AX",
-    "FNGR"
+    "CRMT",
+    "GFIN.L",
+    "HAL.AS"
   ]
 }
