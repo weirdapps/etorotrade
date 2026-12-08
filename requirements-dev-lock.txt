@@ -2723,9 +2723,9 @@ types-pyyaml==6.0.12.20261122 ; python_full_version >= "3.11.5" and python_versi
 types-requests==2.33.0.20261030 ; python_full_version >= "3.11.5" and python_version < "4.0" \
     --hash=sha256:06cfc2e92399bf46eda78a65cd0e2203d29ebbeede78b4ab0a5922f749ce1492 \
     --hash=sha256:42d75eb02ed0f8220904c8fc08d3129742e7fce42fd5cf706395c8bb4c0ad990
-types-setuptools==84.2.0.20261122 ; python_full_version >= "3.11.5" and python_version < "4.0" \
-    --hash=sha256:5c513edc18ac4e5feb11204c379e15c26b849127f569e8d5284e380986cbdcc8 \
-    --hash=sha256:b8cec8f40ad925233859f59922d6cf3df069f31530394a429604cb9521b69ea7
+types-setuptools==84.2.0.20261204 ; python_full_version >= "3.11.5" and python_version < "4.0" \
+    --hash=sha256:3965c19fe0184d73df7f3b1852e284491233b9b091ee036f0c26b80544c51762 \
+    --hash=sha256:eb1862c900a64b45d72ce6c82456e300550e56a92498f52c8e841eff6dc01d70
 types-tabulate==0.10.0.20261006 ; python_full_version >= "3.11.5" and python_version < "4.0" \
     --hash=sha256:505bb455e337e85f2cf1dfa56c25322ef70059f095673861114444fae3e9e8d7 \
     --hash=sha256:b4c5772065de6f5d104daf31a72ce0e78abe07d3b1c7b23e28566b5c95f4faf1
