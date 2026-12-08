@@ -23,6 +23,14 @@ name: Dependabot Auto-Relock
 # pull_request_target + PUSH_PAT are required so the push re-triggers CI
 # (a Dependabot `pull_request` run gets a read-only token and no secrets;
 # a GITHUB_TOKEN push would not re-trigger the CI workflows).
+#
+# GitHub blocks pull_request_target on public repos by default since
+# 2026-12-02: every run here ended in startup_failure from 2026-12-04, so the
+# lockfile-sync job stayed red on every Dependabot PR. Repo Actions policy
+# 27137 ("allow pull_request_target for dependabot-relock only") re-allows the
+# event for this one file. Renaming or moving this workflow drops it out of
+# that policy; update the policy's workflow_path when you do:
+#   gh api repos/weirdapps/etorotrade/actions/policies
 
 'on':
   pull_request_target:
