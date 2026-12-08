@@ -3828,7 +3828,7 @@ AU,AngloGold Ashanti Ltd-ADR,NYSE
 AUY,Yamana Gold Inc,NYSE
 AVTR,Avantor Inc,NYSE
 DCH,Dauch Corporation,NYSE
-BN,Brookfield Corp,NYSE
+BN,Brookfield Corp Ltd,NYSE
 BBAR,Banco BBVA Argentina SA,NYSE
 BCS,Barclays PLC-ADR,NYSE
 BDC,Belden Inc,NYSE
@@ -4006,7 +4006,7 @@ RITM,New Residential Investment Corp,NYSE
 NS,NuStar Energy LP,NYSE
 NSA,National Storage Affiliates Trust,NYSE
 NUS,Nu Skin Enterprises Inc,NYSE
-NVGS,Navigator Holdings Ltd,NYSE
+NVGS,Navigator Gas PLC,NYSE
 NYT,The New York Times Co,NYSE
 CDP,COPT Defense Properties,NYSE
 ONTO,Onto Innovation Inc,NYSE
@@ -5592,7 +5592,7 @@ AEG,Aegon Ltd,NYSE
 BXC,BlueLinx Holdings Inc,NYSE
 BLBD,Blue Bird Corporation,Nasdaq
 PRAA,Pra Group Inc,Nasdaq
-CRMT,Americas Car-Mart Inc,Nasdaq
+CRMTQ,Americas Car-Mart Inc,OTC Markets
 SHOE,Shoe Station Group Inc,Nasdaq
 AVNS,Avanos Medical Inc,NYSE
 APOG,Apogee Enterprises Inc,Nasdaq
@@ -6205,7 +6205,7 @@ OPAD,Offerpad Solutions Inc,Nasdaq
 CMCL,Caledonia Mining Corporation Plc,NYSE
 EPM,Evolution Petroleum Corporation,NYSE
 CPS,Cooper-Standard Holdings Inc,NYSE
-GPMT,Granite Point Mortgage Trust Inc,NYSE
+GPMT,Granite Point Mortgage Trust Inc,OTC Markets
 PINE,Alpine Income Property Trust Inc,NYSE
 HPAI,Helport AI Limited,Nasdaq
 ONIT,Onity Group Inc,NYSE
@@ -6248,7 +6248,7 @@ SDGPEX.DE,iShares STOXX Global Select Dividend 100 UCITS ETF,Xetra ETFs
 VERX.DE,Vanguard FTSE Developed Europe ex UK UCITS ETF,Xetra ETFs
 VGVE.DE,Vanguard FTSE Developed World UCITS ETF,Xetra ETFs
 SXRS.DE,iShares Diversified Commodity Swap UCITS ETF,Xetra ETFs
-EBMMEX.DE,iShares ebrexx Government Germany 0-1yr UCITS ETF,Xetra ETFs
+EBMMEX.DE,iShares Germany Govt Bond 0-1yr UCITS ETF DE,Xetra ETFs
 VNRT.DE,Vanguard FTSE North America UCITS ETF,Xetra ETFs
 LYTR.DE,Amundi Bloomberg Equal-weight Commodity ex-Agriculture UCITS ETF,Xetra ETFs
 ZPRI.DE,SPDR Morningstar Multi-Asset Global Infrastructure UCITS ETF,Xetra ETFs
@@ -6384,7 +6384,7 @@ LLFLQ,Ll Flooring Holdings Inc,NYSE
 ENIC,Enel Chile Sa,NYSE
 AZS.AX,Azure Minerals Ltd,ASX
 STRO,Sutro Biopharma Inc,Nasdaq
-NG,Novagold Resources Inc,NYSE
+NG,NovaGold Corp,NYSE
 HIVE,Hive Digital Technologies Ltd,Nasdaq
 SMR.AX,Stanmore Resources Ltd,ASX
 ABB.AX,Aussie Broadband Ltd,ASX
@@ -7234,7 +7234,7 @@ SPA.L,1Spatial Plc,LSE AIM
 QED.L,Quadrise Plc,LSE AIM
 EBQ.L,Ebiquity Plc,LSE AIM
 KAT.L,Katoro Gold Plc,LSE AIM
-GFIN.L,Gfinity Plc,LSE AIM
+CIQ.L,CIQ Plc,LSE AIM
 IOM.L,Iomart Group Plc,LSE AIM
 GMR.L,Gaming Realms Plc,LSE AIM
 GVMH.L,Grand Vision Media Holdings,LSE
@@ -8203,7 +8203,7 @@ BAMNB.AS,Koninklijke BAM Groep NV,Euronext Amsterdam
 PHARM.AS,Pharming Group NV,Euronext Amsterdam
 HEIJM.AS,Koninklijke Heijmans NV,Euronext Amsterdam
 VLK.AS,Van Lanschot Kempen NV,Euronext Amsterdam
-HAL.AS,HAL Trust,Euronext Amsterdam
+HAL.NA,HAL Trust,Euronext Amsterdam
 CRBN.AS,Corbion NV,Euronext Amsterdam
 CTPNV.AS,Ctp NV,Euronext Amsterdam
 ECMPA.AS,Eurocommercial Properties NV,Euronext Amsterdam
@@ -10371,6 +10371,7 @@ CVR18,LockedForCVR18,NYSE
 CVR19,LockedForCVR19,NYSE
 CVR20,LockedForCVR20,NYSE
 LYNX,Lyntris Inc,NYSE
+SMDS US,DS SMITH PLC-SPON ADR,NYSE
 MSGR,MSG RANGERS CORP-WI,NYSE
 2513.HK,Knowledge Atlas Technology JSC Ltd,HKEX
 0625.HK,Shein Global Holdings,HKEX
@@ -10383,6 +10384,7 @@ MSGR,MSG RANGERS CORP-WI,NYSE
 3223.HK,Ingenic Semiconductor Co Ltd,HKEX
 6680.HK,JL MAG Rare-Earth Co. Ltd,HKEX
 SKFVERA SS,SKF VERTEVO AB - A SHS,Stockholm Stock Exchange
+RGS.AX,RAMSAY GENERALE DE SA SA-CDI,ASX
 BITA,iShares Bitcoin Premium Income ETF,Nasdaq
 QQQM,Invesco Nasdaq 100 ETF,Nasdaq
 IDEF,iShares Defense Industrials and Tech Active ETF,Nasdaq
