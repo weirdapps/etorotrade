@@ -1,30 +1,30 @@
 section,item,value,detail,coverage,sample_size
-metric_predictiveness,upside,-0.058,weak,99.9,2350
-metric_predictiveness,buy_percentage,0.131,weak,99.9,2350
-metric_predictiveness,exret,-0.028,weak,99.9,2350
-metric_predictiveness,roe,-0.061,weak,96.3,2264
-metric_predictiveness,debt_equity,0.073,weak,93.6,2202
-metric_predictiveness,pct_52w_high,0.121,weak,99.9,2350
-metric_predictiveness,pe_forward,0.118,weak,99.9,2350
-metric_predictiveness,pe_trailing,-0.012,weak,99.9,2350
+metric_predictiveness,upside,-0.086,weak,99.8,2497
+metric_predictiveness,buy_percentage,0.118,weak,99.8,2497
+metric_predictiveness,exret,-0.062,weak,99.8,2497
+metric_predictiveness,roe,-0.088,weak,96.0,2401
+metric_predictiveness,debt_equity,0.059,weak,93.5,2338
+metric_predictiveness,pct_52w_high,0.129,weak,99.8,2497
+metric_predictiveness,pe_forward,0.133,weak,99.8,2497
+metric_predictiveness,pe_trailing,-0.009,weak,99.8,2497
 metric_predictiveness,sentiment_score,,insufficient data,0.0,0
-sell_trigger_effectiveness,soft_trigger,38.9,"fires=126, avg_alpha=1.33%",,126
+sell_trigger_effectiveness,soft_trigger,36.2,"fires=138, avg_alpha=1.81%",,138
 sell_trigger_effectiveness,momentum_based_crypto,18.8,"fires=32, avg_alpha=5.91%",,32
-threshold_suggestion,us_mega_BUY_min_roe,61.2,"current=8.0, improvement=+5.2%, p=0.002942329535305599, FDR-significant",,1076
-threshold_suggestion,us_mega_SELL_max_upside,22.6,"current=0, improvement=+8.4%, p=0.9999999286681613, not-significant",,88
-threshold_suggestion,us_mid_BUY_min_upside,23.8,"current=18, improvement=+18.2%, p=8.489875469308572e-13, FDR-significant",,196
-threshold_suggestion,us_mid_BUY_min_buy_percentage,83.3,"current=75, improvement=+6.3%, p=0.00023604632892071375, FDR-significant",,196
-threshold_suggestion,us_mid_BUY_min_roe,24.2,"current=10.0, improvement=+12.5%, p=0.0003844925032915336, FDR-significant",,189
-threshold_suggestion,us_mid_SELL_max_upside,34.1,"current=7.5, improvement=+21.8%, p=0.9762943170765787, not-significant",,290
-threshold_suggestion,eu_large_BUY_min_upside,37.7,"current=12, improvement=+36.6%, p=1.1180760338902473e-05, FDR-significant",,175
-threshold_suggestion,eu_large_BUY_min_roe,17.0,"current=8.0, improvement=+21.0%, p=3.480084706097841e-05, FDR-significant",,175
-threshold_suggestion,eu_mid_BUY_min_upside,23.9,"current=18, improvement=+12.3%, p=0.001966586511116475, FDR-significant",,118
-threshold_suggestion,hk_mega_BUY_min_upside,55.7,"current=15, improvement=+18.1%, p=0.564292660317733, not-significant",,127
-threshold_suggestion,hk_mega_BUY_min_buy_percentage,93.0,"current=65, improvement=+6.1%, p=0.977701237686042, not-significant",,127
-threshold_suggestion,hk_mega_BUY_min_roe,20.5,"current=10.0, improvement=+27.9%, p=0.325793913604457, not-significant",,127
+threshold_suggestion,us_mega_SELL_max_upside,22.6,"current=0, improvement=+8.3%, p=0.9999999719853431, not-significant",,90
+threshold_suggestion,us_mid_BUY_min_upside,21.1,"current=18, improvement=+18.5%, p=3.83026943495679e-14, FDR-significant",,227
+threshold_suggestion,us_mid_BUY_min_buy_percentage,86.2,"current=75, improvement=+8.8%, p=4.95199729703133e-05, FDR-significant",,227
+threshold_suggestion,us_mid_BUY_min_roe,24.2,"current=10.0, improvement=+11.9%, p=0.00025789183532065607, FDR-significant",,212
+threshold_suggestion,us_mid_SELL_max_upside,34.1,"current=7.5, improvement=+20.5%, p=0.949915086919935, not-significant",,299
+threshold_suggestion,eu_large_BUY_min_upside,37.6,"current=12, improvement=+35.6%, p=2.127981133526191e-06, FDR-significant",,187
+threshold_suggestion,eu_large_BUY_min_roe,17.0,"current=8.0, improvement=+22.5%, p=8.858493316665772e-08, FDR-significant",,187
+threshold_suggestion,eu_mid_BUY_min_upside,24.5,"current=18, improvement=+14.3%, p=5.808350397273898e-05, FDR-significant",,125
+threshold_suggestion,eu_mid_SELL_max_upside,2.5,"current=-6.9, improvement=+44.1%, p=0.804235847434029, not-significant",,56
+threshold_suggestion,hk_mega_BUY_min_upside,55.5,"current=15, improvement=+15.8%, p=0.6820859986855794, not-significant",,134
+threshold_suggestion,hk_mega_BUY_min_buy_percentage,93.0,"current=65, improvement=+5.6%, p=0.987504631703701, not-significant",,134
+threshold_suggestion,hk_mega_BUY_min_roe,20.5,"current=10.0, improvement=+27.8%, p=0.325793913604457, not-significant",,134
 threshold_suggestion,hk_large_BUY_min_upside,47.5,"current=18, improvement=+11.5%, p=0.008766617649542452, FDR-significant",,86
-threshold_suggestion,hk_large_SELL_max_upside,-9.2,"current=10, improvement=+14.2%, p=0.003304411421140685, FDR-significant",,65
-regime_performance,risk_on_B,48.2,"mean_return=-1.59%, alpha=-1.25, alpha_hit_rate=46.9",,1796
-regime_performance,risk_on_S,38.6,"mean_return=1.85%, alpha=2.77, alpha_hit_rate=38.8",,415
-regime_performance,neutral_B,54.9,"mean_return=-0.19%, alpha=-1.16, alpha_hit_rate=51.4",,556
-regime_performance,neutral_S,33.6,"mean_return=1.37%, alpha=1.54, alpha_hit_rate=35.5",,125
+threshold_suggestion,hk_large_SELL_max_upside,-7.7,"current=10, improvement=+10.3%, p=0.003300223983405459, FDR-significant",,72
+regime_performance,risk_on_B,48.0,"mean_return=-1.68%, alpha=-1.22, alpha_hit_rate=47.3",,1826
+regime_performance,risk_on_S,38.9,"mean_return=1.77%, alpha=2.83, alpha_hit_rate=38.5",,422
+regime_performance,neutral_B,53.6,"mean_return=-1.12%, alpha=-0.88, alpha_hit_rate=53.5",,675
+regime_performance,neutral_S,39.1,"mean_return=-0.11%, alpha=1.01, alpha_hit_rate=40.4",,151
