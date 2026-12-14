@@ -1,18 +1,24 @@
 {
-  "timestamp": "2026-12-07T02:14:33.132313+00:00",
-  "total_count": 10983,
-  "new_count": 5,
-  "removed_count": 3,
+  "timestamp": "2026-12-14T12:06:48.097272+00:00",
+  "total_count": 10981,
+  "new_count": 6,
+  "removed_count": 8,
   "sample_new": [
-    "CIQ.L",
-    "CRMTQ",
-    "HAL.NA",
-    "RGS.AX",
-    "SMDS US"
+    "AHTS.OL",
+    "ALVAN.PA",
+    "INVVQ",
+    "MCHE.AX",
+    "SMDS",
+    "TRLN"
   ],
   "sample_removed": [
-    "CRMT",
-    "GFIN.L",
-    "HAL.AS"
+    "2020.OL",
+    "CGHE.AX",
+    "CVR1",
+    "CVR2",
+    "INV",
+    "LAB",
+    "SMDS US",
+    "VANTI.PA"
   ]
 }

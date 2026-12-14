@@ -2944,7 +2944,7 @@ SK.PA,SEB SA,Euronext Paris
 SOP.PA,Sopra Steria Group,Euronext Paris
 SEV.PA,Suez,Euronext Paris
 TKTT.PA,Tarkett SA,Euronext Paris
-VANTI.PA,Vantiva SA,Euronext Paris
+ALVAN.PA,Vantiva SA,Euronext Paris
 TFI.PA,TF1 Group,Euronext Paris
 HO.PA,Thales Group,Euronext Paris
 TRI.PA,Trigano SA,Euronext Paris
@@ -3436,7 +3436,7 @@ BIOC,Biocept Inc,OTC Markets
 BIOL,Biolase Inc,OTC Markets
 BKYI,Bio-key International Inc,Nasdaq
 BLFS,BioLife Solutions Inc,Nasdaq
-BLNK,Blink Charging Co,Nasdaq
+BLNK,Blink Energy Co,Nasdaq
 BNGO,BioNano Genomics Inc,Nasdaq
 BOXL,Boxlight Corp,Nasdaq
 BYFC,Broadway Financial Corp,Nasdaq
@@ -4462,7 +4462,7 @@ AGTI,Agiliti Inc,NYSE
 SPNS,Sapiens International Corporation NV,Nasdaq
 DLX,Deluxe Corporation,NYSE
 NMFC,New Mountain Finance Corporation,Nasdaq
-BFLR,BlueFlare Inc,Nasdaq
+BFLR,BlueFlare Inc,OTC Markets
 FNA,Paragon 28 Inc,NYSE
 FPI,Farmland Partners Inc,NYSE
 CHCT,Community Healthcare Trust Incorporated,NYSE
@@ -4914,7 +4914,7 @@ ARNC,Arconic Corporation,NYSE
 EAF,GrafTech International Ltd.,NYSE
 TEX,Terex Corporation,NYSE
 LOPE,Grand Canyon Education Inc.,Nasdaq
-STEM,Stem Inc.,NYSE
+STEM,Stem Inc.,OTC Markets
 VRNT,Verint Systems Inc.,Nasdaq
 AHCO,AdaptHealth Corp.,Nasdaq
 WDFC,WD-40 Company,Nasdaq
@@ -6596,7 +6596,7 @@ SES,Ses Ai Corp,NYSE
 VERI,Veritone Inc,Nasdaq
 RBBN,Ribbon Communications Inc,Nasdaq
 COOK,Traeger Inc,NYSE
-LAB,Standard Biotool,Nasdaq
+TRLN,Treeline Biosciences Inc,Nasdaq
 TDUP,Thredup Inc - Class A,Nasdaq
 AIOT,Powerfleet Inc,Nasdaq
 LGVN,Longeveron Inc-A,Nasdaq
@@ -6728,7 +6728,7 @@ ISRLF,Israel Acquisitions Corp-A,Nasdaq
 HSPOF,Horizon Space Acquisition I,Nasdaq
 BDMD,Baird Medical Investment Holdings Limited,Nasdaq
 AMCI,AMC Robotics Corp,Nasdaq
-INV,Innventure Inc,Nasdaq
+INVVQ,Innventure Inc,OTC Markets
 SEDA,Sdcl Edge Acquisition Corp-A,NYSE
 NUCL,Eagle Nuclear Energy Corp,Nasdaq
 GDST,Goldenstone Acquisition Ltd,OTC Markets
@@ -8203,7 +8203,7 @@ BAMNB.AS,Koninklijke BAM Groep NV,Euronext Amsterdam
 PHARM.AS,Pharming Group NV,Euronext Amsterdam
 HEIJM.AS,Koninklijke Heijmans NV,Euronext Amsterdam
 VLK.AS,Van Lanschot Kempen NV,Euronext Amsterdam
-HAL.NA,HAL Trust,Euronext Amsterdam
+HAL.NA,HAL Holding NV,Euronext Amsterdam
 CRBN.AS,Corbion NV,Euronext Amsterdam
 CTPNV.AS,Ctp NV,Euronext Amsterdam
 ECMPA.AS,Eurocommercial Properties NV,Euronext Amsterdam
@@ -8388,7 +8388,7 @@ NOL.OL,Northern Ocean Ltd,Oslo Stock Exchange
 KOA.OL,Kongsberg Automotive ASA,Oslo Stock Exchange
 BRG.OL,Borregaard ASA,Oslo Stock Exchange
 NORBT.OL,Norbit ASA,Oslo Stock Exchange
-2020.OL,2020 Bulkers Ltd,Oslo Stock Exchange
+AHTS.OL,AHTS Group Ltd,Oslo Stock Exchange
 LINK.OL,Link Mobility Group Holding ASA,Oslo Stock Exchange
 SBNOR.OL,Sparebanken Norge,Oslo Stock Exchange
 NOM.OL,Nordic Mining ASA,Oslo Stock Exchange
@@ -10349,8 +10349,6 @@ ASBH,American Savings Bank NA,NYSE
 NVRI,Enviri Corp (Delaware),NYSE
 FCBM,First Carolina Financial Services Inc,NYSE
 NSCL,Nscale,NYSE
-CVR1,LockedForCVR1,Nasdaq
-CVR2,LockedForCVR2,Nasdaq
 CVR3,LockedForCVR3,Nasdaq
 CVR4,LockedForCVR4,Nasdaq
 CVR5,LockedForCVR5,Nasdaq
@@ -10371,7 +10369,7 @@ CVR18,LockedForCVR18,NYSE
 CVR19,LockedForCVR19,NYSE
 CVR20,LockedForCVR20,NYSE
 LYNX,Lyntris Inc,NYSE
-SMDS US,DS SMITH PLC-SPON ADR,NYSE
+SMDS,DS SMITH PLC-SPON ADR,NYSE
 MSGR,MSG RANGERS CORP-WI,NYSE
 2513.HK,Knowledge Atlas Technology JSC Ltd,HKEX
 0625.HK,Shein Global Holdings,HKEX
@@ -10969,7 +10967,7 @@ FCAP.AX,Fidelity Global Future Leaders Active ETF,ASX
 ASAO.AX,abrdn Sustainable Asian Opportunities Active ETF Managed Fund,ASX
 VHGR.AX,Vaneck Core + Diversified High Growth Active Etf,ASX
 USHY.AX,Global X USD High Yield Bond Currency Hedged ETF,ASX
-CGHE.AX,Claremont Global Fund hedged Managed Fund,ASX
+MCHE.AX,Montaka Global Investments Fund hedged Active ETF,ASX
 MRE.AX,Metrics Real Estate Multi-Strategy Fund,ASX
 DVBA.AX,Betashares Diversified Balanced ETF,ASX
 AGX1.AX,Antipodes Global Shares EQMF ETF,ASX
