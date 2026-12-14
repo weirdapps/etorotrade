@@ -1380,6 +1380,8 @@ def _infer_currency_zone(ticker: str) -> str:
         return "CRYPTO"
     if ticker.endswith(".AE"):
         return "AED"
+    if ticker.endswith(".TA"):
+        return "ILS"
     return "USD"
 
 
@@ -3235,7 +3237,20 @@ def synthesize_stock(
     ticker_str = str(ticker)
     is_european = any(
         ticker_str.endswith(s)
-        for s in (".DE", ".L", ".PA", ".AS", ".MI", ".MC", ".BR", ".OL", ".ST", ".HE", ".CO")
+        for s in (
+            ".DE",
+            ".L",
+            ".PA",
+            ".AS",
+            ".MI",
+            ".MC",
+            ".BR",
+            ".OL",
+            ".ST",
+            ".HE",
+            ".CO",
+            ".TA",
+        )
     )
     is_hk = ticker_str.endswith(".HK")
 

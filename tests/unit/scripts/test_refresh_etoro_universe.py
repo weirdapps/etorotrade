@@ -638,6 +638,7 @@ class TestSuffixAudit:
                 "SAP.DE",
                 "RRL.ASX",
                 "NOVN.ZU",
+                "LUMI.IT",
                 "TCOM.CH",
                 "AAPL.EUR",
                 "STX.US",

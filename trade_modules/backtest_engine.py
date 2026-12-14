@@ -66,7 +66,20 @@ def _region_for_ticker(ticker: str) -> str:
         return "uk"
     if ticker.endswith(".HK"):
         return "hk"
-    eu_suffixes = (".DE", ".PA", ".AS", ".MI", ".MC", ".CO", ".ST", ".OL", ".HE", ".BR", ".NV")
+    eu_suffixes = (
+        ".DE",
+        ".PA",
+        ".AS",
+        ".MI",
+        ".MC",
+        ".CO",
+        ".ST",
+        ".OL",
+        ".HE",
+        ".BR",
+        ".NV",
+        ".TA",
+    )
     if any(ticker.endswith(s) for s in eu_suffixes):
         return "eu"
     return "us"

@@ -38,6 +38,7 @@ _SUFFIX_CCY = {
     ".ST": "SEK",  # Stockholm
     ".OL": "NOK",  # Oslo
     ".CO": "DKK",  # Copenhagen (EUR-pegged, but its own rate for cap normalization)
+    ".TA": "ILS",  # Tel Aviv (prices in agorot, 1/100 shekel; market cap in shekels)
 }
 
 # Currencies that move with (or are pegged to) the US dollar for a EUR investor.

@@ -199,7 +199,7 @@ class RateLimiter:
         # Check if it's a US ticker or determine region by suffix
         if is_us_ticker(ticker):
             return "US"
-        elif ticker.endswith((".L", ".PA", ".AS", ".BR", ".MI", ".MC", ".F", ".DE")):
+        elif ticker.endswith((".L", ".PA", ".AS", ".BR", ".MI", ".MC", ".F", ".DE", ".TA")):
             return "EUROPE"
         elif ticker.endswith((".HK", ".SS", ".SZ", ".T", ".TW", ".KS", ".KQ")):
             return "ASIA"

@@ -191,6 +191,8 @@ def classify_geography(row):
         return "Europe"  # London exchange
     elif symbol.endswith(".CO"):
         return "Europe"  # Copenhagen exchange
+    elif symbol.endswith((".TA", ".IT")):
+        return "Europe"  # Tel Aviv (Yahoo, eToro spelling), classed as European
     elif symbol.endswith(".HK"):
         # Could be China or Hong Kong company
         return geography_mapping.get(symbol, "China")

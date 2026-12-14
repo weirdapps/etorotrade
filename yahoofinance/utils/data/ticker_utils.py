@@ -174,7 +174,20 @@ def get_ticker_exchange_suffix(ticker: str) -> str | None:
         return None
 
     # Look for common exchange suffixes
-    suffixes = [".HK", ".L", ".PA", ".DE", ".NV", ".MI", ".BR", ".T", ".AX", ".CO", "-USD"]
+    suffixes = [
+        ".HK",
+        ".L",
+        ".PA",
+        ".DE",
+        ".NV",
+        ".MI",
+        ".BR",
+        ".T",
+        ".AX",
+        ".CO",
+        ".TA",
+        "-USD",
+    ]
 
     for suffix in suffixes:
         if ticker.upper().endswith(suffix.upper()):

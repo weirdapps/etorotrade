@@ -2459,6 +2459,7 @@ def generate_report_html(
             ".CO": "DK",
             ".HK": "HK",
             ".AE": "AE",
+            ".TA": "IL",
             ".T": "JP",
         }
         for _sfx, _lbl in _region_map.items():
