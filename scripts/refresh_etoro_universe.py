@@ -99,7 +99,12 @@ EXCHANGE_NAMES: dict[int, str] = {
     43: "LSE AIM",
     44: "LSE",
     56: "Tokyo Stock Exchange",
+    58: "Tel Aviv",
 }
+
+#: Venues eToro has LOADED but may not have opened. See :func:`drop_unlaunched_venues`.
+_LAUNCH_GATED_VENUES = ("Tel Aviv",)
+_RATES_BATCH = 100
 
 _HTTP_TIMEOUT_SEC = 30
 _USER_AGENT = (
@@ -135,6 +140,10 @@ _SUFFIX_REMAP = {
     ".LSB": ".LS",
     ".IM": ".MI",
     ".LN": ".L",
+    # Tel Aviv, new in December 2026: 520 rows on exchangeID 58, NOT Italy (that is .IM).
+    # Measured 2026-12-14: 24 of 25 sampled names return bars from Yahoo under .TA.
+    # Owner ruling the same day: include them, classed as European.
+    ".IT": ".TA",
 }
 
 # Markers for a WRAPPER over a US listing rather than a venue: the bare ticker IS the listing.
@@ -686,6 +695,67 @@ def fetch_all_instruments(
     )
 
 
+def drop_unlaunched_venues(items: list[dict], api_key: str, user_key: str) -> list[dict]:
+    """Hold back a gated venue until eToro has actually started trading it.
+
+    ``distributionType`` cannot say this. On 2026-12-14 all 520 Tel Aviv rows passed
+    :func:`is_openable`, yet every one quoted the same placeholder bid of 20.0 stamped 2026-11-08,
+    none had ever traded, and ``/market-data/search`` (what order routing uses) knew none of them.
+    ``isInternalInstrument`` cannot say it either: it is also True on live lines (BOO.L).
+
+    One real trade (``lastExecution`` > 0) anywhere on the venue admits the whole venue, so the
+    names arrive by themselves on the first refresh after launch. A rates call that fails RAISES:
+    reading an outage as "not launched" would drop a live venue from the universe for a week.
+    """
+    out = items
+    for venue in _LAUNCH_GATED_VENUES:
+        ids = [str(i["instrumentId"]) for i in items if i.get("exchangeName") == venue]
+        if not ids:
+            continue
+        if _any_has_traded(ids, api_key, user_key):
+            logger.info("%s is trading on eToro: %d instruments admitted", venue, len(ids))
+            continue
+        logger.warning(
+            "%s is loaded on eToro but has never traded: %d instruments held back", venue, len(ids)
+        )
+        out = [i for i in out if i.get("exchangeName") != venue]
+    return out
+
+
+def _any_has_traded(ids: list[str], api_key: str, user_key: str, max_retries: int = 3) -> bool:
+    """True when any instrument has a last execution. Raises RuntimeError when eToro won't say."""
+    for start in range(0, len(ids), _RATES_BATCH):
+        last_error = ""
+        for attempt in range(1, max_retries + 1):
+            headers = {
+                "User-Agent": _USER_AGENT,
+                "Accept": "application/json",
+                "x-api-key": api_key,
+                "x-user-key": user_key,
+                "x-request-id": str(uuid.uuid4()),
+            }
+            params = {"instrumentIds": ",".join(ids[start : start + _RATES_BATCH])}
+            try:
+                r = requests.get(
+                    f"{INSTRUMENTS_URL}/rates",
+                    headers=headers,
+                    params=params,
+                    timeout=_HTTP_TIMEOUT_SEC,
+                )
+                if r.status_code == 200 and r.json().get("rates"):
+                    if any((x.get("lastExecution") or 0) > 0 for x in r.json()["rates"]):
+                        return True
+                    break
+                last_error = f"HTTP {r.status_code}, no rates"
+            except requests.RequestException as e:
+                last_error = f"{type(e).__name__}: {e}"
+            if attempt < max_retries:
+                time.sleep(2**attempt)
+        else:
+            raise RuntimeError(f"launch check: all {max_retries} attempts failed. {last_error}")
+    return False
+
+
 _CSV_COLUMNS = ["symbol", "company", "exchange"]
 
 
@@ -753,6 +823,7 @@ def main(
     logger.info("Fetching eToro market-data instruments (Stocks + ETFs)...")
     try:
         items = fetch_all_instruments(api_key, user_key)
+        items = drop_unlaunched_venues(items, api_key, user_key)
     except RuntimeError as e:
         logger.error(str(e))
         return 1

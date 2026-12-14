@@ -254,6 +254,7 @@ def _infer_region_from_ticker(ticker: str) -> str:
         ".HE",
         ".BR",
         ".VI",
+        ".TA",
     ]
     for suffix in eu_suffixes:
         if ticker.endswith(suffix):

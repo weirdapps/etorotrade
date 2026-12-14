@@ -39,6 +39,7 @@ _FX_VOL_ANNUAL = {
     "DKK": 0.005,  # Danish krone tightly EUR-pegged
     "SEK": 0.060,
     "NOK": 0.080,
+    "ILS": 0.098,  # ECB daily fixings 2020-2025
 }
 
 
@@ -69,6 +70,7 @@ _SUFFIX_TO_CURRENCY = {
     ".CO": "DKK",  # Copenhagen — DKK actually but EUR-pegged in pricing
     ".ST": "SEK",  # Stockholm
     ".OL": "NOK",  # Oslo
+    ".TA": "ILS",  # Tel Aviv
 }
 
 DEFAULT_REF_CURRENCY = "EUR"

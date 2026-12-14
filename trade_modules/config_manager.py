@@ -25,6 +25,7 @@ _YAHOO_SUFFIX_MAP = {
     "ZU": "SW",  # SIX Swiss Exchange — eToro's spelling of Zurich
     "ASX": "AX",  # Sydney — eToro uses three letters, Yahoo two
     "LSB": "LS",  # Euronext Lisbon
+    "IT": "TA",  # Tel Aviv. NOT Italy, which eToro spells .IM
 }
 
 # ".CH" USED TO BE IN THE TABLE ABOVE, MAPPED TO "SW" AND LABELLED SWITZERLAND. IT IS NOT.
@@ -475,7 +476,7 @@ class ConfigManager:
                 if suf in _WRAPPER_SUFFIXES:
                     return self.get_data_fetch_ticker(stem)
                 # 2. exchange-suffix remap (.NV→.AS, .IM→.MI, .LN→.L, .ZU→.SW, .ASX→.AX,
-                #    .LSB→.LS).
+                #    .LSB→.LS, .IT→.TA).
                 if suf in _YAHOO_SUFFIX_MAP:
                     return stem + "." + _YAHOO_SUFFIX_MAP[suf]
                 # 3. US class share (single letter, no further exchange suffix): BRK.B → BRK-B.
@@ -514,7 +515,7 @@ class ConfigManager:
             return "HK"
         elif normalized_ticker.endswith(".L"):
             return "UK"
-        elif normalized_ticker.endswith((".PA", ".DE", ".NV", ".MI", ".BR")):
+        elif normalized_ticker.endswith((".PA", ".DE", ".NV", ".MI", ".BR", ".TA")):
             return "EU"
         elif normalized_ticker.endswith(".T"):
             return "JP"

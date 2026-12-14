@@ -121,7 +121,8 @@ class ImprovementAnalyzer:
         if ".HK" in ticker:
             return "HK"
         elif any(
-            x in ticker for x in [".PA", ".DE", ".L", ".ST", ".CO", ".OL", ".BR", ".AS", ".MC"]
+            x in ticker
+            for x in [".PA", ".DE", ".L", ".ST", ".CO", ".OL", ".BR", ".AS", ".MC", ".TA"]
         ):
             return "EU"
         elif "-USD" in ticker:

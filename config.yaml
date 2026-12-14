@@ -634,7 +634,7 @@ regional_adjustments:
     # European markets have sparser analyst coverage and lower hit rates
     buy_pct_discount: -5        # Allow 5pp lower %B (sparser coverage)
     dividend_bonus: true        # Count dividend yield as return supplement
-    suffixes: ['.DE', '.L', '.PA', '.AS', '.MI', '.MC', '.BR', '.OL', '.ST', '.HE', '.CO']
+    suffixes: ['.DE', '.L', '.PA', '.AS', '.MI', '.MC', '.BR', '.OL', '.ST', '.HE', '.CO', '.TA']
   hong_kong:
     # HK has highest hit rate - slightly more favorable
     suffixes: ['.HK']

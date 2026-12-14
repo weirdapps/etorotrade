@@ -1013,6 +1013,7 @@ class TradeConfig:
             ".AT",
             ".IR",
             ".IC",
+            ".TA",
         ]
         if any(ticker.endswith(suffix) for suffix in eu_suffixes):
             return "eu"
