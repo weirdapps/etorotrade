@@ -17,6 +17,7 @@ from trade_modules.config_manager import ConfigManager  # noqa: E402
 from trade_modules.fx_sizing import currency_for_ticker  # noqa: E402
 from trade_modules.riskfirst.fx import currency_of  # noqa: E402
 from trade_modules.trade_config import TradeConfig  # noqa: E402
+from yahoofinance.utils.network.rate_limiter import RateLimiter  # noqa: E402
 
 ITEMS = [
     {"instrumentId": 1, "symbol": "AAPL", "displayName": "Apple", "exchangeName": "Nasdaq"},
@@ -44,6 +45,12 @@ def test_it_is_european_everywhere_and_priced_in_shekels():
     assert ConfigManager().get_ticker_geography("LUMI.TA") == "EU"
     assert currency_of("LUMI.TA") == currency_for_ticker("LUMI.TA") == "ILS"
     assert _infer_currency_zone("LUMI.TA") == "ILS"
+
+
+def test_the_rate_limiter_files_it_with_europe():
+    region = RateLimiter().get_ticker_region
+    assert region("LUMI.TA") == region("SAP.DE") == "EUROPE"
+    assert region("AAPL") == "US" and region("0700.HK") == "ASIA"
 
 
 def test_a_loaded_venue_that_never_traded_is_held_back():
