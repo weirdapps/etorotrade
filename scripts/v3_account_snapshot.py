@@ -36,9 +36,9 @@ import uuid
 from datetime import datetime, timezone
 from pathlib import Path
 
-_PORTFOLIO = "https://www.etoro.com/api/public/v1/trading/info/portfolio"
-_PNL = "https://www.etoro.com/api/public/v1/trading/info/real/pnl"
-_TRADEINFO = "https://www.etoro.com/api/public/v1/user-info/people/{u}/tradeinfo?period={p}"
+_PORTFOLIO = "https://public-api.etoro.com/api/v1/trading/info/portfolio"
+_PNL = "https://public-api.etoro.com/api/v1/trading/info/real/pnl"
+_TRADEINFO = "https://public-api.etoro.com/api/v1/user-info/people/{u}/tradeinfo?period={p}"
 _USERNAME = os.environ.get("ETORO_USERNAME", "plessas")
 _INPUT_CSV = Path(os.path.expanduser("~/SourceCode/etorotrade/yahoofinance/input/portfolio.csv"))
 _DEFAULT_OUT = "~/Downloads/v3_live_account.json"
@@ -110,7 +110,7 @@ def _instrument_map() -> dict[int, str]:
     return out
 
 
-_SEARCH = "https://www.etoro.com/api/public/v1/market-data/search"
+_SEARCH = "https://public-api.etoro.com/api/v1/market-data/search"
 _CRYPTO = {
     "BTC": "BTC-USD",
     "ETH": "ETH-USD",
