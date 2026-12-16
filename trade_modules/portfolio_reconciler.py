@@ -24,7 +24,7 @@ from datetime import datetime
 from typing import Any
 
 # eToro public API base (the private api.etoro.com endpoints return 404)
-ETORO_PUBLIC_API = "https://www.etoro.com/api/public/v1"
+ETORO_PUBLIC_API = "https://public-api.etoro.com/api/v1"
 ETORO_USERNAME = "plessas"
 
 # Known eToro symbolFull → Yahoo Finance mappings for edge cases

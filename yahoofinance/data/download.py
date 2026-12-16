@@ -776,7 +776,7 @@ async def _fetch_etoro_portfolio(username: str, api_key: str, user_key: str, run
 
     import aiohttp
 
-    url = f"https://www.etoro.com/api/public/v1/user-info/people/{username}/portfolio/live"
+    url = f"https://public-api.etoro.com/api/v1/user-info/people/{username}/portfolio/live"
 
     headers = {
         "X-REQUEST-ID": str(uuid.uuid4()),
@@ -830,7 +830,7 @@ async def _fetch_etoro_instrument_metadata(
 
     # Build URL with comma-separated instrument IDs
     ids_param = ",".join(map(str, unique_ids))
-    url = f"https://www.etoro.com/api/public/v1/market-data/instruments?instrumentIds={ids_param}"
+    url = f"https://public-api.etoro.com/api/v1/market-data/instruments?instrumentIds={ids_param}"
 
     headers = {
         "X-REQUEST-ID": str(uuid.uuid4()),
