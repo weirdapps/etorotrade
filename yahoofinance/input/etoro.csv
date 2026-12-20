@@ -353,7 +353,7 @@ ARM,ARM Holdings PLC,Nasdaq
 SDZNY,Sandoz Group AG-ADR,OTC Markets
 IBIT,iShares Bitcoin Trust,Nasdaq
 QIHU,Qihoo 360 Technology,NYSE
-ARKB,ARK 21Shares Bitcoin ETF,CBOE
+TBIT,21Shares Bitcoin ETF,CBOE
 JMEI,Jumei Intl Holdings,NYSE
 CYOU,ChangYou.com,Nasdaq
 TDTH,Trident Digital Tech Holdings Ltd,Nasdaq
@@ -481,7 +481,7 @@ COP,ConocoPhillips Co,NYSE
 ET,Energy Transfer LP,
 HUM,Humana Inc,NYSE
 EPD,Enterprise Products Partners LP,NYSE
-SYY,Sysco Corp,NYSE
+SYY,Sysco Holdings Corp,NYSE
 IM,Ingram Micro Inc,NYSE
 JCI,Johnson Controls Inc,NYSE
 PAGP,Plains GP Holdings LP,Nasdaq
@@ -653,7 +653,7 @@ GNW,Genworth Financial Inc,NYSE
 EMN,Eastman Chemical Co,NYSE
 DF,Dean Foods Co,NYSE
 AZO,Autozone Inc,NYSE
-ACCH,Accendra Health Inc,OTC Markets
+ACCHD,Accendra Health Inc,OTC Markets
 HRL,Hormel Foods Corp,NYSE
 GME,GameStop Corp.,NYSE
 CNP,Centerpoint Energy Inc,NYSE
@@ -1430,7 +1430,7 @@ KBX.DE,Knorr-Bremse AG,FRA
 SRT.DE,Sartorius AG,FRA
 MTX.DE,MTU Aero Engines AG,FRA
 HOT.DE,HOCHTIEF AG,FRA
-TLX.DE,Talanx AG,FRA
+TLX.DE,Talanx SE,FRA
 AT1.DE,Aroundtown SA,FRA
 AFX.DE,Carl Zeiss Meditec AG,FRA
 LEG.DE,LEG Immobilien AG,FRA
@@ -3460,7 +3460,7 @@ PUBM,PUBMATIC INC-CLASS A,Nasdaq
 DVAX,Dynavax Technologies Corp,Nasdaq
 EGAN,eGain Corp,Nasdaq
 EKSO,Ekso Bionics Holdings Inc,Nasdaq
-EVFMD,Evofem Biosciences Inc,OTC Markets
+EVFM,Evofem Biosciences Inc,OTC Markets
 APP,Applovin Corp,Nasdaq
 TTCFQ,Tattooed Chef Inc,Nasdaq
 FRSX,Foresight Autonomous Holdings Ltd-ADR,Nasdaq
@@ -4053,7 +4053,7 @@ SCS,Steelcase Inc,NYSE
 HYLN,Hyliion Holdings Corp,NYSE
 SHLX,Shell Midstream Partners LP,NYSE
 SHO,Sunstone Hotel Investors Inc,NYSE
-SITC,SITE Centers Corp,NYSE
+SITC,SITE Centers Corp,OTC Markets
 SKX,Skechers USA Inc,NYSE
 SLCA,US Silica Holdings Inc,NYSE
 SOGO,Sogou Inc,NYSE
@@ -5390,7 +5390,7 @@ HLMN,Hillman Solutions Corp,Nasdaq
 COHU,Cohu Inc,Nasdaq
 ICFI,ICF International Inc,Nasdaq
 FMS,Fresenius Medical Care AG,NYSE
-FULC,Fulcrum Therapeutics Inc,Nasdaq
+SLTE,Slate Medicines Inc,Nasdaq
 NTST,Netstreit Corp,NYSE
 HURN,Huron Consulting Group Inc,Nasdaq
 URGN,UroGen Pharma Ltd,Nasdaq
@@ -7279,7 +7279,7 @@ KMK.L,Kromek Group Plc,LSE AIM
 GBP.L,Global Petroleum Ltd,LSE AIM
 RCN.L,Redcentric Plc,LSE AIM
 SUS.L,S & U Plc,LSE
-TRB.L,Tribal Group Plc,LSE AIM
+TRB.L,TRB Group PLC,LSE AIM
 HPAC.L,Hermes Pacific Investments P,LSE
 REC.L,Record Plc,LSE
 CNR.L,Condor Gold Plc,LSE
@@ -10349,7 +10349,7 @@ ASBH,American Savings Bank NA,NYSE
 NVRI,Enviri Corp (Delaware),NYSE
 FCBM,First Carolina Financial Services Inc,NYSE
 NSCL,Nscale,NYSE
-CVR3,LockedForCVR3,Nasdaq
+BKAIF,BIOKEY CAYMAN INC,OTC Markets
 CVR4,LockedForCVR4,Nasdaq
 CVR5,LockedForCVR5,Nasdaq
 CVR6,LockedForCVR6,Nasdaq
@@ -10381,6 +10381,13 @@ MSGR,MSG RANGERS CORP-WI,NYSE
 3308.HK,Zhongji Innolight Co Ltd,HKEX
 3223.HK,Ingenic Semiconductor Co Ltd,HKEX
 6680.HK,JL MAG Rare-Earth Co. Ltd,HKEX
+0392.HK,Beijing Enterprises Holdings Ltd,HKEX
+0371.HK,Beijing Enterprises Water Group Ltd,HKEX
+1910.HK,Samsonite Group S.A.,HKEX
+1052.HK,Yuexiu Transport Infrastructure Ltd,HKEX
+2678.HK,Texhong International Group Ltd,HKEX
+1882.HK,Haitian International Holdings Ltd,HKEX
+0598.HK,Sinotrans Ltd (H shares),HKEX
 SKFVERA SS,SKF VERTEVO AB - A SHS,Stockholm Stock Exchange
 RGS.AX,RAMSAY GENERALE DE SA SA-CDI,ASX
 BITA,iShares Bitcoin Premium Income ETF,Nasdaq
@@ -10427,6 +10434,11 @@ AIUP,FINQ FIRST US Large Cap AI-Managed Equity ETF,NYSE
 BCI,abrdn Bloomberg All Commodity Strategy K-1 Free ETF,NYSE
 DYNF,iShares U.S. Equity Factor Rotation Active ETF,NYSE
 VLUE,iShares MSCI USA Value Factor ETF,NYSE
+MRNY,YieldMax MRNA Option Income Strategy ETF,NYSE
+QDTE,Roundhill Nasdaq-100 0DTE Covered Call Strategy ETF,NYSE
+RDTE,Roundhill Russell 2000 0DTE Covered Call Strategy ETF,NYSE
+YMAX,YieldMax Universe Fund of Option Income ETFs,NYSE
+EUPF.DE,Shiller US Sector Screened UCITS ETF,Xetra ETFs
 EUV,Corgi Lithography & Semiconductor Photonics ETF,NYSE
 CGGR,Capital Group Growth ETF,NYSE
 PYLD,PIMCO Multisector Bond Active ETF,NYSE
@@ -10517,9 +10529,13 @@ SXLB.L,SS SPDR S&P US Materials Select Sector UCITS ETF,LSE
 SXLC.L,SS SPDR S&P US Communication Services Select Sector UCITS ETF,LSE
 MXUS.L,Invesco MSCI USA UCITS ETF,LSE
 AIGA.L,WisdomTree Agriculture,LSE
+UCAP.L,Shiller US Sector Value UCITS ETF - LSE USD line,LSE
 VGLA.DE,Vanguard FTSE Global All-Cap UCITS ETF USD Acc,Xetra ETFs
 VGSA.DE,Vanguard FTSE Global Small-Cap UCITS ETF USD Acc,Xetra ETFs
 VXUS.DE,Vanguard FTSE All-World Ex-US UCITS ETF USD Acc,Xetra ETFs
+LVWC.DE,Amundi MSCI World (2x) Leveraged UCITS ETF Acc,Xetra ETFs
+CAPE.PA,Shiller Europe Sector Value UCITS ETF,Euronext Paris
+CAPU.PA,Shiller US Sector Value UCITS ETF - Euronext Paris EUR line,Euronext Paris
 AIQ.AX,Alternative Investment Trust,ASX
 BDCI.AX,Muzinich Global Income Fund-Active ETF,ASX
 CIEM.AX,Colchester Emerging Markets Bond Complex ETF,ASX
@@ -10980,3 +10996,8 @@ GOOD.AX,Janus Henderson Sustainable Credit Active ETF,ASX
 FEMX.AX,Fidelity Global Emerging Markets Active ETF,ASX
 FUTR.AX,Janus Henderson Global Sustainable Equity Active ETF,ASX
 RGOS.AX,Russell SUST Global Opportunities Complex ETF,ASX
+GQG.AX,GQG Partners Inc,ASX
+PMGOLD.AX,Perth Mint Gold Structured Product,ASX
+ETPMAG.AX,Global X Physical Silver Structured,ASX
+IBIT.AX,iShares Bitcoin ETF/Australia,ASX
+QETH.AX,Betashares Ethereum ETF,ASX
