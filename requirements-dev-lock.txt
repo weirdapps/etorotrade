@@ -2705,9 +2705,9 @@ trio-websocket==0.12.2 ; python_full_version >= "3.11.5" and python_version < "4
 trio==0.35.0 ; python_full_version >= "3.11.5" and python_version < "4.0" \
     --hash=sha256:7efb295c78a0ecd1235c5759e620b5da564ca80d2efcb0055423588547248b96 \
     --hash=sha256:9a062a029487c1bdbcc1b2543b729a0bde857ce478b1512c84f391f628e0c5c9
-types-pyyaml==6.0.12.20261206 ; python_full_version >= "3.11.5" and python_version < "4.0" \
-    --hash=sha256:1acf26554738b7149f32e6ee4337cbee0ac2223d385f8369fdfb0c2c6b70a44e \
-    --hash=sha256:ff9edf01ca2e513a10bfee745e6be045dc4e835491ecb4b2c55b583bfc6675a6
+types-pyyaml==6.0.12.20261220 ; python_full_version >= "3.11.5" and python_version < "4.0" \
+    --hash=sha256:3b04312cb013424b07765f8ab386cd26b5e2b7f22026afe2ea74e3992726067e \
+    --hash=sha256:d64bf06d1c034cfbf3c9abebefdb3df3432511e21703a2225322b1d7f973feee
 types-requests==2.33.0.20261030 ; python_full_version >= "3.11.5" and python_version < "4.0" \
     --hash=sha256:06cfc2e92399bf46eda78a65cd0e2203d29ebbeede78b4ab0a5922f749ce1492 \
     --hash=sha256:42d75eb02ed0f8220904c8fc08d3129742e7fce42fd5cf706395c8bb4c0ad990
