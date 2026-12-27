@@ -1,41 +1,14 @@
 {
-  "timestamp": "2026-12-20T21:05:48.754374+00:00",
+  "timestamp": "2026-12-27T21:05:04.200518+00:00",
   "total_count": 11002,
-  "new_count": 26,
-  "removed_count": 5,
+  "new_count": 2,
+  "removed_count": 2,
   "sample_new": [
-    "0371.HK",
-    "0392.HK",
-    "0598.HK",
-    "1052.HK",
-    "1882.HK",
-    "1910.HK",
-    "2678.HK",
-    "ACCHD",
-    "BKAIF",
-    "CAPE.PA",
-    "CAPU.PA",
-    "ETPMAG.AX",
-    "EUPF.DE",
-    "EVFM",
-    "GQG.AX",
-    "IBIT.AX",
-    "LVWC.DE",
-    "MRNY",
-    "PMGOLD.AX",
-    "QDTE",
-    "QETH.AX",
-    "RDTE",
-    "SLTE",
-    "TBIT",
-    "UCAP.L",
-    "YMAX"
+    "BEP",
+    "ENGY"
   ],
   "sample_removed": [
-    "ACCH",
-    "ARKB",
-    "CVR3",
-    "EVFMD",
-    "FULC"
+    "BEPC",
+    "XPON"
   ]
 }
