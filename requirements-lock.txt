@@ -1558,9 +1558,9 @@ pandas==3.1.2 ; python_full_version >= "3.11.5" and python_version < "4.0" \
     --hash=sha256:f61403e4430861e9a70f09062721c080076a6d6a8004d2f4a063c07e3edadf6d \
     --hash=sha256:fd9db4e343bdea7949c1daa8c532839ebf3ab00176b435b51cd8528af1e3d045 \
     --hash=sha256:fdfc776463ab8c597cc918e4a194489a9b1572228c7d6ef0c7e3f2d7c63e966d
-peewee==4.5.4 ; python_full_version >= "3.11.5" and python_version < "4.0" \
-    --hash=sha256:253ecdbb820bf1c5627d93310046c0664c7cd71c28b663059d9017287a329e46 \
-    --hash=sha256:813a5241a495cdc6fbd55b169d381491cd0062cdc82ccda05a9d8f51f69607d0
+peewee==4.5.5 ; python_full_version >= "3.11.5" and python_version < "4.0" \
+    --hash=sha256:87e5b50d73371ce4da89a80828b65ec062292ca7336eb3d44f93d3127c739535 \
+    --hash=sha256:d6afbc403a1eef3255aa84ce048758287585f0a167735ba8de381ee7a67f17ff
 pillow==13.0.0 ; python_full_version >= "3.11.5" and python_version < "4.0" \
     --hash=sha256:02464da86f561f410e13b061ec37c3068a9cb557a095494157742d07b3c24a27 \
     --hash=sha256:04a63720f79e22fd54d897c233a68314c50ca0603360f54ce2bd5db8f0f43782 \
