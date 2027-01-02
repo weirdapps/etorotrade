@@ -1795,6 +1795,7 @@
   "BEN.AX": "1993-02-26T00:00:00",
   "BEN.PA": "1997-09-29T00:00:00",
   "BENF": "2021-12-03T00:00:00",
+  "BEP": "2005-11-15T00:00:00",
   "BEPC": "2020-07-24T00:00:00",
   "BES.MI": "2000-01-03T00:00:00",
   "BESI.AS": "1998-07-20T00:00:00",
@@ -10945,7 +10946,7 @@
   "ZYBT": "2025-01-07T00:00:00",
   "ZYME": "2017-04-28T00:00:00"
  },
- "generated_at": "2026-12-27T23:56:02",
+ "generated_at": "2027-01-01T23:52:01",
  "note": "Confirmed IPO/first-trade dates only. Failed probes are never recorded.",
  "schema_version": 1,
  "source": "yfinance Ticker.history(period='max') first bar"
